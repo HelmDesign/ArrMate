@@ -1,0 +1,6 @@
+{
+  "name": "ArrMate",
+  "description": "Cross-platform manager client for Sonarr and Radarr instances with search, queue, library, and calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
